@@ -15,7 +15,7 @@ public class IfElseIf {
 			if(city.equalsIgnoreCase("Banglore")) {
 				System.out.println("Hello Banglore ...... meghana biryani tinnara....");
 			}if(city.equalsIgnoreCase("chennai")) {
-				System.out.println("hii chennai.....okaadu>>>>>ghilli");
+				System.out.println("hii madrasii.....vanakam");
 			}else {
 				System.out.println("enter invalid city!!!");
 			}
